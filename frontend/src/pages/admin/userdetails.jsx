@@ -22,7 +22,7 @@ function Details() {
           console.log(response.data.message);
         }
       } catch (error) {
-        console.error(error.response.data);
+        console.error(error.message);
       }
     };
 
