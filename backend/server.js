@@ -11,7 +11,8 @@ const errormiddleware = require("./middleware/errorhandlingmiddleware")
 const limiter = require("./middleware/ratelimitmiddleware")
 const app = express()
 const allowedorigins = [
-    "http://localhost:5173",
+    "http://localhost:5174",
+    "classwork-bay.vercel.app"
 ]
 const corsOptions = {
     origin: function(origin, callback){
