@@ -23,4 +23,6 @@ const testConnection = async () => {
     console.error("S3 connection failed:", error);
   }
 };
-testConnection();
+testConnection().catch((error) => {
+    console.error(error);
+});

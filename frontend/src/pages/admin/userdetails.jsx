@@ -25,9 +25,10 @@ function Details() {
   };
 
   useEffect(() => {
-    getdata();
-  }, []);
-
+    getdata().catch((error) => {
+        console.error(error);
+    });
+}, []);
   const handledelete = async (userID) => {
     try {
       const response = await API.delete(`/api/users/delete/${userID}`, {
@@ -38,7 +39,7 @@ function Details() {
 
       if (response.data.success === true) {
         alert("User deleted");
-        getdata();
+        await getdata();
       } else {
         console.log(response.data);
       }
