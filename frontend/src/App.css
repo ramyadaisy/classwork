@@ -1,40 +1,342 @@
-form {
-    width: 300px;
-    margin: 100px auto;
-    padding: 25px;
-    background-color: lightpink;
-    border-radius: 8px;
-    text-align: center;
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
 }
 
-form h2 {
-    color: purple;
-    font-size: 24px;
-    font-weight: bold;
-    margin-bottom: 20px;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGIN PAGE */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: #9ce0e9;
+}
+
+.login-form {
+    width: 380px;
+    max-width: 100%;
+    padding: 40px;
+    background-color: rgb(242, 181, 181);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #D8CCEE;
+}
+
+.login-form h2 {
+    color: #8064A2;
+    margin-bottom: 25px;
+}
+
+.login-form p {
+    color: #A99ABF;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #e78fc6;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #a0e2ed;
+    color: rgb(250, 176, 225);
+    cursor: pointer;
+}
+
+.login-form p {
+    margin: 8px 0;
+}
+
+.login-form p:not(:first-of-type) {
+    color: #cdfc8d;
+    font-size: 13px;
+}
+
+/* GENERAL FORM */
+
+form {
+    width: 380px;
+    max-width: 95%;
+    padding: 35px;
+    background-color: rgb(238, 178, 230);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #D8CCEE;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 form input {
     width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    background-color: white;
-    color: black;
-    border: 1px solid gray;
-    border-radius: 5px;
-    box-sizing: border-box;
+    padding: 14px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 8px;
+    background-color: #e8dee9;
 }
 
 form button {
     width: 100%;
-    padding: 10px;
-    background-color: purple;
-    color: white;
-    border-radius: 5px;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ebe7ea;
+    color: rgb(237, 6, 179);
     cursor: pointer;
 }
 
 form p {
+    margin: 8px 0;
+    color: #cdfc8d;
+    font-size: 13px;
+}
+
+/* TASK PAGE */
+
+.task-page {
+    min-height: 100vh;
+    padding: 40px 25px;
+    background-color: #f2f4f8;
+    font-family: Arial, sans-serif;
+}
+
+.task-page h1 {
+    text-align: center;
+    color: #eee1e1;
+    margin-bottom: 25px;
+}
+
+.task-page h2 {
+    text-align: center;
+    color: #dcc9c9;
+}
+
+/* TASK FORM */
+
+.task-page .task-form {
+    width: 450px;
+    max-width: 95%;
+    margin: 30px auto 40px;
+    padding: 30px;
+    background-color: rgb(186, 119, 173);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgb(231, 152, 192);
+}
+
+.task-page .task-form input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #f3acd3;
+    border-radius: 5px;
+    background-color: rgb(244, 143, 217);
+}
+
+.task-page .task-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background-color: #ed6fd0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* TASK LIST */
+
+.task-list {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.task-list h3 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* TASK CARD */
+
+.task-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px lightgray;
+}
+
+.task-card h4 {
+    color: #222;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.task-card p {
+    color: rgb(94, 41, 41);
+    font-size: 18px;
+}
+
+/* STATUS */
+
+.task-status {
+    display: inline-block;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    background-color: #ffeadc;
+    color: #a34d20;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+
+.task-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.task-buttons button {
+    flex: 1;
+    padding: 12px 15px;
+    margin: 0;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #cf0404;
+}
+
+.complete-btn {
+    background-color: #269b68;
+}
+
+.delete-btn {
+    background-color: #dc4545;
+}
+
+.task-buttons button:hover {
+    opacity: 0.8;
+}
+
+.task-buttons button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.task-error {
+    text-align: center;
     color: red;
-    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .login-form {
+        width: 100%;
+        padding: 25px;
+    }
+
+    form {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .task-page {
+        padding: 20px 12px;
+    }
+
+    .task-page .task-form {
+        width: 100%;
+    }
+
+    .task-list {
+        grid-template-columns: 1fr;
+    }
+
+    .task-buttons {
+        flex-direction: column;
+    }
+
+}
+.team-page {
+    min-height: 100vh;
+    padding: 30px;
+    background: #d0b9ca;
+}
+
+.team-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.team-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: rgb(220, 103, 241);
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.team-form input:not([type="checkbox"]),
+.team-form select {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0 20px;
+    box-sizing: border-box;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.team-member input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.team-form button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.team-page .team-list {
+    max-width: 900px;
+    margin: 30px auto;
 }
